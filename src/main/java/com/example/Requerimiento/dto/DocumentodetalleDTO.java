@@ -22,3 +22,4 @@ public class DocumentodetalleDTO {
     private Date fecha2;
     private Long estadoId;
 }
+

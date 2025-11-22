@@ -17,6 +17,7 @@ import java.util.List;
 
 @Service
 public class VehiculoServiceImpl implements VehiculoService {
+
     private final VehiculoRepository vehiculoRepository;
     private final VehiculoMapper vehiculoMapper;
     private final EstadoRepository estadoRepository;

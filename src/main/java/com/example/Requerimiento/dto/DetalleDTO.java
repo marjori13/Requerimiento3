@@ -17,3 +17,4 @@ public class DetalleDTO {
     private Long servicioVehiculoId;
     private Long estadoId;
 }
+

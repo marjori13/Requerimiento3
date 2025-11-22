@@ -25,3 +25,4 @@ public interface DetalleMapper {
 
     List<DetalleDTO> toDTOs(List<Detalle> list);
 }
+

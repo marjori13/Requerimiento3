@@ -26,3 +26,4 @@ public interface DocumentodetalleMapper {
 
     List<DocumentodetalleDTO> toDTOs(List<Documentodetalle> list);
 }
+

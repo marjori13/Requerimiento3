@@ -40,3 +40,4 @@ public class Chofer {
     private List<Serviciovehiculo> servicioVehiculos;
 
 }
+

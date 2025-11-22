@@ -12,3 +12,4 @@ public class TipodocumentoDTO {
     private Long id;
     private String tipo;
 }
+

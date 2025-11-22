@@ -5,4 +5,5 @@ import com.example.Requerimiento.entity.Almacen;
 import com.example.Requerimiento.service.base.GenericService;
 
 public interface AlmacenService extends GenericService<Almacen, AlmacenDTO, Long> {
+
 }

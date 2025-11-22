@@ -15,7 +15,6 @@ import java.util.List;
 @CrossOrigin(origins = "http://localhost:4200")
 public class ServiciovehiculoController {
     private final ServiciovehiculoService servicioVehiculoService;
-
     public ServiciovehiculoController(ServiciovehiculoService servicioVehiculoService) {
         this.servicioVehiculoService = servicioVehiculoService;
     }

@@ -12,3 +12,4 @@ public class EstadoDTO {
     private Long id;
     private String estado;
 }
+

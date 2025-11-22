@@ -21,3 +21,4 @@ public interface VehiculoMapper {
 
     List<VehiculoDTO> toDTOs(List<Vehiculo> list);
 }
+

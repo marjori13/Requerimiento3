@@ -49,4 +49,5 @@ public class Documentodetalle {
     @JoinColumn(name = "ESTADO_ID")
     private Estado estado;
 
+
 }

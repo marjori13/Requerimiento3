@@ -30,3 +30,4 @@ public interface ServiciovehiculoMapper {
 
     List<ServiciovehiculoDTO> toDTOs(List<Serviciovehiculo> list);
 }
+

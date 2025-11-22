@@ -17,6 +17,7 @@ import java.util.List;
 
 @Service
 public class TiendaServiceImpl implements TiendaService {
+
     private final TiendaRepository tiendaRepository;
     private final TiendaMapper tiendaMapper;
     private final EstadoRepository estadoRepository;

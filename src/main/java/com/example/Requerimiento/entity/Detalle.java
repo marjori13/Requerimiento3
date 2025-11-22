@@ -40,3 +40,4 @@ public class Detalle {
     @OneToMany(mappedBy = "detalle", fetch = FetchType.LAZY)
     private List<Documentodetalle> documentoDetalles;
 }
+

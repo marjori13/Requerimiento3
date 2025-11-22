@@ -22,3 +22,4 @@ public class Tipodocumento {
     @Column(name = "TIPO", nullable = false, length = 50)
     private String tipo;
 }
+

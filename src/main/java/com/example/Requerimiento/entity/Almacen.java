@@ -27,3 +27,4 @@ public class Almacen {
     @OneToMany(mappedBy = "almacen", fetch = FetchType.LAZY)
     private List<Serviciovehiculo> servicioVehiculos;
 }
+

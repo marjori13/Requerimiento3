@@ -12,3 +12,4 @@ public class AlmacenDTO {
     private Long id;
     private String nombre;
 }
+

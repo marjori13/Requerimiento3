@@ -19,3 +19,4 @@ public class VehiculoDTO {
     private Integer altura;
     private Long estadoId;
 }
+

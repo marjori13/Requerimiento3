@@ -7,3 +7,4 @@ import com.example.Requerimiento.service.base.GenericService;
 
 public interface TiendaService extends GenericService<Tienda, TiendaDTO, Long> {
 }
+

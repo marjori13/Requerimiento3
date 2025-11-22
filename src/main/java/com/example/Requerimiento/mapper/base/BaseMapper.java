@@ -9,3 +9,4 @@ public interface BaseMapper<E, D> {
 
     List<D> toDTOList(List<E> entities);
 }
+

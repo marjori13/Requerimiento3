@@ -25,3 +25,4 @@ public interface TiendaMapper {
 
     List<TiendaDTO> toDTOs(List<Tienda> list);
 }
+

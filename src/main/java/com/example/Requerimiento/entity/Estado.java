@@ -41,3 +41,4 @@ public class Estado {
     @OneToMany(mappedBy = "estado", fetch = FetchType.LAZY)
     private List<Vehiculo> vehiculos;
 }
+

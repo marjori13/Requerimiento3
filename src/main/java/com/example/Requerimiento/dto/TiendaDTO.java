@@ -18,3 +18,4 @@ public class TiendaDTO {
     private String direccion;
     private Long estadoId;
 }
+

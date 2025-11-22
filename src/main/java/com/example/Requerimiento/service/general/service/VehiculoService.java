@@ -6,3 +6,4 @@ import com.example.Requerimiento.service.base.GenericService;
 
 public interface VehiculoService extends GenericService<Vehiculo, VehiculoDTO, Long> {
 }
+

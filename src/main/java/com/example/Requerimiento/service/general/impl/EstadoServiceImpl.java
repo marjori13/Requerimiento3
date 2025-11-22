@@ -13,6 +13,7 @@ import java.util.List;
 
 @Service
 public class EstadoServiceImpl implements EstadoService {
+
     private final EstadoRepository estadoRepository;
     private final EstadoMapper mapper;
 

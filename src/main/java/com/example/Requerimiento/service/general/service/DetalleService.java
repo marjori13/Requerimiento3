@@ -5,4 +5,5 @@ import com.example.Requerimiento.mapper.DetalleMapper;
 import com.example.Requerimiento.service.base.GenericService;
 
 public interface DetalleService extends GenericService<DetalleMapper, DetalleDTO, Long> {
+
 }

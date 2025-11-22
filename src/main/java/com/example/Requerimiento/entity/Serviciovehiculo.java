@@ -20,6 +20,7 @@ import java.util.List;
 @Table(name="SERVICIO_VEHICULO")
 public class Serviciovehiculo {
 
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "ID")

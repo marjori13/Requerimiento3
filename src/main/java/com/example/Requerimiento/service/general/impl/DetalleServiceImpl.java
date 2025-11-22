@@ -16,6 +16,7 @@ import java.util.List;
 
 @Service
 public class DetalleServiceImpl implements DetalleService {
+
     private final DetalleRepository detalleRepository;
     private final DetalleMapper detalleMapper;
     private final TiendaRepository tiendaRepository;

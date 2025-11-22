@@ -14,3 +14,4 @@ public class ServicioDTO {
     private Long estadoId;
     private Date fecha;
 }
+
